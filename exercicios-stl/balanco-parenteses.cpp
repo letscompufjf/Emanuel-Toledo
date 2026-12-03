@@ -5,7 +5,7 @@ int main ()
 {
     string t;
 
-    while (cin >> t)
+    while (getline(cin,t))
     {
         stack<char> st;
         bool ok = true;
